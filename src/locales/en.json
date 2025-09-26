@@ -1,0 +1,25 @@
+
+{
+    "welcome": "Welcome",
+    "login_tagline": "Your Talent, Your Flight.",
+    "login": "Login",
+    "sign_up": "Sign Up",
+    "login_desc": "Enter your credentials to access your account.",
+    "role_question": "Are you an Athlete or a Coach?",
+    "athlete": "Athlete",
+    "coach": "Coach",
+    "email": "Email",
+    "password": "Password",
+    "signup_desc": "You're one step closer to your goals. Create an account to start your journey.",
+    "full_name": "Full Name",
+    "your_name": "Your Name",
+    "create_account": "Create Account",
+    "select_language": "Select Your Language",
+    "language_hindi": "हिन्दी (Hindi)",
+    "language_english": "English",
+    "language_tamil": "தமிழ் (Tamil)",
+    "language_bengali": "বাংলা (Bengali)",
+    "language_telugu": "తెలుగు (Telugu)",
+    "language_marathi": "मराठी (Marathi)",
+    "continue": "Continue"
+}

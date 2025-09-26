@@ -1,0 +1,25 @@
+
+{
+    "welcome": "स्वागत है",
+    "login_tagline": "आपकी प्रतिभा, आपकी उड़ान।",
+    "login": "लॉग इन करें",
+    "sign_up": "साइन अप करें",
+    "login_desc": "अपने खाते तक पहुंचने के लिए अपनी क्रेडेंशियल दर्ज करें।",
+    "role_question": "क्या आप một एथलीट हैं या कोच?",
+    "athlete": "एथलीट",
+    "coach": "कोच",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "signup_desc": "आप अपने लक्ष्यों के एक कदम और करीब हैं। अपनी यात्रा शुरू करने के लिए एक खाता बनाएं।",
+    "full_name": "पूरा नाम",
+    "your_name": "आपका नाम",
+    "create_account": "खाता बनाएं",
+    "select_language": "अपनी भाषा चुनें",
+    "language_hindi": "हिन्दी",
+    "language_english": "English (अंग्रेज़ी)",
+    "language_tamil": "தமிழ் (तमिल)",
+    "language_bengali": "বাংলা (बंगाली)",
+    "language_telugu": "తెలుగు (तेलुगु)",
+    "language_marathi": "मराठी",
+    "continue": "जारी रखें"
+}
